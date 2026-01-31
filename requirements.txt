@@ -1,0 +1,62 @@
+# Core
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy[asyncio]==2.0.25
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+timescale==0.1.1
+
+# Redis
+redis==5.0.1
+aioredis==2.0.1
+
+# Task Queue
+celery==5.3.6
+kombu==5.3.6
+aiohttp==3.9.1
+
+# Exchange Data
+ccxt==4.2.19
+python-binance==1.0.19
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.3
+polars==0.20.2
+
+# Backtesting
+vectorbt==0.26.0
+backtrader==1.9.76.123
+
+# ML
+torch==2.2.0
+optuna==3.5.0
+scikit-learn==1.4.0
+cvxpy==1.5.1
+
+# Monitoring
+prometheus-client==0.19.0
+prometheus-fastapi-instrumentator==6.1.0
+
+# Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+httpx==0.26.0
+
+# Utilities
+tenacity==8.2.3
+structlog==24.1.0
+python-json-logger==2.0.7
+
+# Dashboard
+streamlit==1.29.0
+plotly==5.18.0

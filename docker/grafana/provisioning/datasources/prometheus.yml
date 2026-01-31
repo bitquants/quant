@@ -1,0 +1,19 @@
+apiVersion: 1
+
+datasources:
+  - name: Prometheus
+    type: prometheus
+    access: proxy
+    url: http://prometheus:9090
+    isDefault: true
+    editable: false
+
+  - name: TimescaleDB
+    type: postgres
+    access: proxy
+    url: timescale:5432
+    database: quantflow
+    user: postgres
+    password: postgres
+    isDefault: false
+    editable: false
